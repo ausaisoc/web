@@ -16,6 +16,16 @@ Thumbs.db
 # Node modules if you add them later
 node_modules/
 
+# Secrets, virtualenvs, and local app data
+.env
+.env.*
+!.env.example
+.venv/
+**/__pycache__/
+*.py[cod]
+*.db
+eventbrite-manager/data/
+
 deepResearch/
 
 2025-12-28-PR-Comments.txt
